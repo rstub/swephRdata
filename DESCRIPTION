@@ -1,9 +1,12 @@
 Package: swephRdata
 Type: Package
 Title: Data files for the 'swephR' package
-Version: 0.0.1
+Version: 0.1.0
 Author: Ralf Stubner
 Maintainer: Ralf Stubner <ralf.stubner@gmail.com>
 Description: Data files to provide the full Swiss Ephemeris for usage with the
   'swephR' package.
-License: GPL (>= 2)
+License: AGPL
+URL: https://codeberg.org/rstub/swephR/data
+BugReports: https://codeberg.org/rstub/swephRdata/issues/
+
